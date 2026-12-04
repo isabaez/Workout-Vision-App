@@ -127,3 +127,7 @@ propose adding it.
 <!-- Filled in by /init-project. The CM path; the stack and the official docs used (with the date checked); the rules files and what each covers; the line budget; convention exceptions the dev approved. Facts only; nothing sensitive in a public repo. -->
 - CLAUDE.md lives at the repo root.
 - Stack: a SwiftUI iOS app (Swift, AVFoundation camera capture, Apple Vision body-pose detection). The Swift files sit at the repo root; there is no Xcode project or `Package.swift` committed yet, so nothing builds from the repo alone.
+- Rules files: `.claude/rules/swift.md` (naming, concurrency, camera permission, `startRunning`, Vision coordinates) and `.claude/rules/swiftui-accessibility.md` (labels, control sizes, Dynamic Type, Reduce Motion), both scoped to `**/*.swift`.
+- Official docs used (checked 2026-12-03): the Swift API Design Guidelines, the Swift book's Concurrency chapter, Apple's AVFoundation authorization and `startRunning()` pages, Vision's body-pose article, SwiftUI accessibility fundamentals, and the HIG accessibility page. Apple pages that render empty load through their `/tutorials/data/documentation/….json` form.
+- Line budget: CLAUDE.md was 160 lines at setup; keep it under about 200.
+- The conventions scan only understands web code (CSS, HTML, JS); for this project, read the Swift files instead.
