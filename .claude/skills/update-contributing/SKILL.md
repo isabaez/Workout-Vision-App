@@ -71,4 +71,5 @@ propose adding it.
 <!-- Filled in by /init-project. The QA branch's name and anything to restart after merging into it; where deploy steps are documented; the pre-PR checks and which of them need a running service. Facts only; nothing sensitive in a public repo. -->
 - QA branch: `beta`. Nothing to restart after merging into it: the app runs on a device or the iOS Simulator, with no server.
 - No deploy steps are documented yet (no TestFlight or App Store setup).
-- No pre-PR checks exist yet: there is no build configuration, test target or linter in the repo.
+- Pre-PR check: the `xcrun … swiftc -typecheck` line from CLAUDE.md › Commands (needs Xcode, no running service). It fails today on known concurrency errors; there is no build configuration, test target or linter yet.
+- No Releasing section yet: add one when there is a TestFlight or App Store process.
