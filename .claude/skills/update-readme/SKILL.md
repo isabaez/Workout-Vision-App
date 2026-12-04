@@ -88,5 +88,7 @@ propose adding it.
 ## This project
 
 <!-- Filled in by /init-project. README size and whether audits fan out; which existing sections map to the four required parts; sections tied to code (e.g. a setup section that must match service files); numbers or counts that must stay current. Facts only; nothing sensitive in a public repo. -->
-- README.md is only a title line before this setup; init-project Step 6 writes the full README. It is small, so audits don't fan out.
-- No setup section is tied to service files: the app has no services. Setup steps must match how the app is built (there is no Xcode project or `Package.swift` committed yet).
+- README.md is about 4 KB, so audits don't fan out. Sections: the intro (name and introduction), "Getting it running locally", "Directory layout", "Working with Claude Code", then "License" (MIT, LICENSE file).
+- "Getting it running locally" describes adding the Swift files to a new Xcode project, because none is committed; rewrite it, and its "Known issue" line, when the Xcode project lands or the code compiles.
+- "Directory layout" lists every Swift file at the repo root: keep it in step when files are added, moved or renamed.
+- The agents list must say which agents only apply to a web build (accessibility-auditor, design-reviewer).
