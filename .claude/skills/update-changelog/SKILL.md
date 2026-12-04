@@ -123,4 +123,4 @@ dev: merge the changelog PR, then open the `[ production deploy ]` PR. If you ha
 <!-- Filled in by /init-project. Facts this skill needs: the production and QA branch names; public or private; history notes (import PRs, refs that are PR numbers rather than issues); anything unusual about releases. Facts only; nothing sensitive in a public repo. -->
 - Production branch: `main`. QA branch: `beta`. The repo is public.
 - History: an initial README-only commit, then the SwiftUI squat-tracker prototype committed straight to `main` on 2026-12-03 (`de3bf34`), before `develop` existed. Everything after that arrives through PRs into `develop`.
-- No releases or App Store builds yet; a "release" here is a `[ production deploy ]` merge into `main`.
+- First release in CHANGELOG.md: `[2026-12-03]`, the prototype (`de3bf34`), backfilled by /init-project. No App Store builds yet; a release here is a `[ production deploy ]` merge into `main`.
